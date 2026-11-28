@@ -79,6 +79,7 @@ ChatGPT工具和资料汇总学习，持续更新......
 - [awesome-chatgpt](https://github.com/saharmor/awesome-chatgpt): 各种 ChatGPT 提示词用法的文章和想法。
 - [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts): ChatGPT 提示词清单。
 - [ChatGPT 指令大全](https://www.explainthis.io/zh-hant/chatgpt)（中文内容）: 精炼过的指令语句，让你充分发挥 ChatGPT 的强大功能。
+- [cn-personas](https://github.com/meiqiu912/cn-personas): 六个可直接复制的中文角色扮演人设提示词包（甲方、老会计、县城亲戚、压力面试官、老摊主、毒舌点评），粘进任何 AI 就能练难聊的对话，MIT 许可。
 
 ## 开发工具（API、SDK）
 
