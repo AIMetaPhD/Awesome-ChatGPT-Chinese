@@ -33,6 +33,7 @@ ChatGPT工具和资料汇总学习，持续更新......
 
 - [ChatGPT Desktop App](https://github.com/sonnylazuardi/chatgpt-desktop)：Windows/MacOS 桌面选单列应用程式。使用 Tauri 和 Rust 开发。
 - [chatgpt-mac](https://github.com/vincelwt/chatgpt-mac)：MacOS 选单列应用程式。
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### 编辑器
 
